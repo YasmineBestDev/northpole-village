@@ -1,4 +1,4 @@
-# ProjetQualiteDev
+# Northpole Village
 
 ## 1. Présentation
 
